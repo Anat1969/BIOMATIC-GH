@@ -1,5 +1,5 @@
 /* מטמון פשוט: הדף תמיד מהרשת כשאפשר, תמונות וקבצי בנייה מהמטמון */
-const CACHE = "biomatic-v13";
+const CACHE = "biomatic-v14";
 
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => {
