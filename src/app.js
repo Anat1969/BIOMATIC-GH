@@ -99,7 +99,7 @@ const ARTICLE_LINKS = {"energy/solar": "light-trap", "energy/kinetic": "pressed-
 
 /* תיק מנגנון: לכל מקור שנפתח לו תיק, קישור לתשריט המונפש שמראה איך המנגנון עובד.
    המפתח הוא מפתח המקור. מקבילו בצד השני: FILES ב-src/data.js של SirtoneiHadgamaBiomimetica-GH. */
-const MECHANISM_FILES = ["prairie-dog", "sea-sponge", "woodpecker", "morpho", "nose", "oyster-reef", "slime-mould", "termite", "mangrove", "bamboo", "sunflower"];
+const MECHANISM_FILES = ["prairie-dog", "sea-sponge", "woodpecker", "morpho", "nose", "oyster-reef", "slime-mould", "termite", "mangrove", "bamboo", "sunflower", "bark"];
 const mechanismUrl = key => `https://tik-manganon.vercel.app/#${key}/0`;
 
 function renderSubs(){
