@@ -52,3 +52,6 @@ The top bar holds only the app name (links home), content navigation, and ONE lo
 
 ## גשר מארק ובינה
 - 05.11.2026: `index.html` טוען את `https://arc-and-bina.vercel.app/bridge.js`. מי שמגיע מארק ובינה עם `?ab_q=...&ab_back=...` רואה פס תחתון עם שאלת המחקר וכפתור חזרה. הקישור הנכנס: לקוח "תולעת" אל `#water/street-runoff`. המיפוי בצד השני: `BRIDGES` ב-`src/data.js` של ArcAndBina-GH.
+
+## קישור לתיק מנגנון
+- 23.12.2026: לכל מקור שנפתח לו תיק באפליקציית תיק מנגנון (https://tik-manganon.vercel.app, ריפו SirtoneiHadgamaBiomimetica-GH) יש סימון "יש תיק מנגנון" על הכרטיס, וכפתור "איך המנגנון עובד" בעמוד ההעמקה. הרשימה: `MECHANISM_FILES` ב-`src/app.js`, לפי מפתח המקור. תיק חדש נוסף בשני המקומות, ושם מריצים `node tools/sync-catalog.mjs` אחרי כל שינוי במבנה הנושאים כאן.
