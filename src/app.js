@@ -97,6 +97,11 @@ const materialUrl = id => `https://tavla-machzorit.vercel.app/#/nature?ch=${id}`
 /* כתבה לכל תגלית (public/articles, נבנות מ-articles/build.mjs בריפו TavlaMachzorit-GH) */
 const ARTICLE_LINKS = {"energy/solar": "light-trap", "energy/kinetic": "pressed-crystal", "wellbeing/air-filter": "light-cleans-air", "water/treatment": "pebble-bed", "wellbeing/carbon": "fast-basalt", "structure/lightweight": "diatom", "wellbeing/indoor-air": "salt-humidity", "climate/envelope-cooling": "silver-ant"};
 
+/* תיק מנגנון: לכל מקור שנפתח לו תיק, קישור לתשריט המונפש שמראה איך המנגנון עובד.
+   המפתח הוא מפתח המקור. מקבילו בצד השני: FILES ב-src/data.js של SirtoneiHadgamaBiomimetica-GH. */
+const MECHANISM_FILES = ["prairie-dog", "sea-sponge"];
+const mechanismUrl = key => `https://tik-manganon.vercel.app/#${key}/0`;
+
 function renderSubs(){
   railSubs.querySelectorAll(".tab, .blurb, .material-link").forEach(n=>n.remove());
   const t = topic();
@@ -227,6 +232,7 @@ function renderStage(){
       ${kingdomHead(k, srcState(src))}
       <div class="source-head">
         <span class="open-hint">להעמקה ←</span>
+        ${MECHANISM_FILES.includes(src.key) ? `<span class="mech-flag">יש תיק מנגנון</span>` : ""}
         <span class="label">${src.strategy}</span>
         <h2>${src.name}</h2>
         <span class="taxon">${src.taxon}</span>
@@ -320,6 +326,7 @@ function openDetail(key){
       <span class="strat">${s.strategy}</span>
       <span class="rule"></span>
       <div class="nav-strip">
+        ${MECHANISM_FILES.includes(s.key) ? `<a class="btn mech-link" href="${mechanismUrl(s.key)}" target="_blank" rel="noopener" title="תשריט מונפש בתיק מנגנון: איך הגילוי הופך למנגנון, תקלה אחר תקלה">איך המנגנון עובד</a>` : ""}
         <button class="btn" data-print-one="${s.key}" title="דף A4 אחד למקור זה">הדפסת דף</button>
         ${list.length>1 ? `<button class="btn" data-go="${nxt.key}">הבא: ${nxt.name}</button>` : ""}
         <button class="btn" data-close>סגירה</button>
